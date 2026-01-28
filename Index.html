@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <link rel="stylesheet" href="Style.css">
+
+</head>
+<div id="cartIcon">
+  <i class="fas fa-shopping-cart"></i>
+  <span id="cartCount">0</span>
+</div>
+
+<body>
+  <header class="site-header">
+    <div class="brand"><img src="/img/002-nike-logos-swoosh-white-Photoroom.png" alt=""></div>
+
+    <nav class="main-nav">
+      <a href="index.html">Home</a>
+      <a href="men.html">Men</a>
+      <a href="woman.html">Women</a>
+      <a href="kids.html">Kids</a>
+
+      <button class="cta">Shop</button>
+    </nav>
+    <button class="menu-toggle" id="menuToggle" aria-label="Open menu">☰</button>
+  </header>
+  <section class="hero">
+    <div class="hero-left">
+      <h1 class="hero-title">Engineered for Speed</h1>
+      <p class="hero-sub">New AirStride — Lightweight. Responsive. Unstoppable.</p>
+      <div class="hero-actions">
+        <button class="btn primary">Shop Now</button>
+        <button class="btn outline"
+          onclick="document.getElementById('discover').scrollIntoView({behavior: 'smooth'})">Discover</button>
+      </div>
+    </div>
+
+    <div class="hero-right">
+      <!-- Replace these images with your AI-generated hero & original screenshot for the before/after -->
+      <div class="ba-slider" id="baSlider">
+        <img src="/img/W_Nike_Vomero_Plus-Photoroom.png" alt="">
+      </div>
+    </div>
+  </section>
+
+  <div class="flexer">
+    <h1>MORE CHOICE.MORE RUNNING</h1>
+    <img
+      src="https://static.nike.com/a/images/f_auto/dpr_1.3,cs_srgb/h_1039,c_limit/a03f3d77-1e83-45fa-b4a9-f604ea39c699/nike-just-do-it.png"
+      alt="">
+    <img
+      src="https://static.nike.com/a/images/f_auto/dpr_1.3,cs_srgb/h_1047,c_limit/aa78398a-53eb-4eae-af87-f7ede0c9345d/nike-just-do-it.png"
+      alt="">
+    <img
+      src="https://static.nike.com/a/images/f_auto/dpr_1.3,cs_srgb/h_1039,c_limit/d36e6a28-d512-4885-988b-13fc58861c79/nike-just-do-it.png"
+      alt="">
+    <img
+      src="https://static.nike.com/a/images/f_auto/dpr_1.3,cs_srgb/h_1039,c_limit/35436ddd-b308-4bb5-aa7e-ea1f7da3be72/nike-just-do-it.png"
+      alt="">
+  </div>
+  <section id="discover" class="discover">
+    <div class="discover-content">
+      <h2>Discover Air Force</h2>
+      <p>The Nike Air Force is more than just a sneaker—it's a cultural icon. Originally launched in 1982, this classic
+        shoe has stood the test of time, becoming a favorite across generations for its clean design, premium comfort,
+        and unmatched versatility.</p>
+    </div>
+
+    <div class="discover-grid">
+      <div class="discover-card">
+        <img src="/img/AIR+FORCE+1-Photoroom.png" alt="Lightweight">
+        <h3>Lightweight</h3>
+        <p>Designed for effortless movement and agility.</p>
+      </div>
+      <div class="discover-card">
+        <img src="/img/AIR+FORCE+2-Photoroom.png" alt="Lightweight">
+        <h3>Responsive Cushioning</h3>
+        <p>Energy return with every step.</p>
+      </div>
+      <div class="discover-card">
+        <img src="/img/AIR+FORCE+3-Photoroom.png" alt="Lightweight">
+        <h3>Sustainable</h3>
+        <p>Built with recycled and eco-friendly materials.</p>
+      </div>
+      <div class="discover-card">
+        <img src="/img/AIR+FORCE+4-Photoroom.png" alt="Lightweight">
+        <h3>Performance Tested</h3>
+        <p>Trusted by professional athletes worldwide.</p>
+      </div>
+    </div>
+    <div class="discover-cta">
+      <a href="#shop" class="btn primary">Explore Collection</a>
+    </div>
+  </section>
+
+
+  <section class="featured">
+    <h2 class="feature-title">
+      <img src="/img/Nike-Logo-Photoroom.png" alt="" class="featured-logo">
+      Trending Now
+    </h2>
+
+    <div class="feature-container">
+      <article class="feature-card">
+        <img src="/img/Bestseller+NIKE+METCON+10-Photoroom.png" alt="">
+        <h3>Nike Metcon 10</h3>
+        <p class="pricce">₹5,499</p>
+        <span class="tag">🔥 Best Seller</span>
+      </article>
+      <article class="feature-card">
+        <img src="/img/New+NIKE+AVA+ROVER-Photoroom.png" alt="">
+        <h3>Nike AVA Rover</h3>
+        <p class="price">₹9,999</p>
+        <span class="tag">✨ New</span>
+      </article>
+      <article class="feature-card">
+        <img src="/img/calm-sandals-t1BKK6-Photoroom.png" alt="">
+        <h3>Calm Sandals</h3>
+        <p class="price">₹7,499</p>
+        <span class="tag">⚡Popular Shoes</span>
+      </article>
+
+
+    </div>
+  </section>
+
+  <section class="New">
+
+    <h2>New Featured</h2>
+
+
+    <div class="card-container">
+      <div class="slider" id="slider">
+        <div class="slide">
+          <img src="/img/NIKE+AIR+MAX+PULSE.png" alt="">
+          <p style="font-weight: bold;">Nike Air Max Pulse</p>
+          <p class="price">MRP : ₹5,499</p>
+          <span class="badge">🔥 Hot Drop</span>
+        </div>
+        <div class="slide">
+          <img src="/img/shox-tl-shoes-Photoroom.png" alt="">
+          <p style="font-weight: bold;">Nike Shox TL</p>
+          <p class="price">MRP : ₹6,499</p>
+          <span class="badge">🔥 Hot Drop</span>
+        </div>
+        <div class="slide">
+          <img src="img/AIR ZOOM.png" alt="">
+          <p style="font-weight: bold;">Nike Air Zoom</p>
+          <p class="price">MRP : ₹4,499</p>
+          <span class="badge">🔥 Hot Drop</span>
+        </div>
+        <div class="slide">
+          <img src="/img/Nike shoes-pink.png" alt="">
+          <p style="font-weight: bold;">A'One Ep</p>
+          <p class="price">MRP : ₹8,499</p>
+          <span class="badge">🔥 Hot Drop</span>
+        </div>
+        <div class="slide">
+          <img src="img/luka-77-pf-back-to-school-Photoroom.png" alt="">
+          <p style="font-weight: bold;">Luka.77 PF Back To Shool</p>
+          <p class="price">MRP : ₹9,499</p>
+          <span class="badge">🔥 Hot Drop</span>
+        </div>
+        <div class="slide">
+          <img src="/img/jordan-heir-series-pf-denim-and-gold-Photoroom.png" alt="">
+          <p style="font-weight: bold;">Nike Air Max 90 Premium</p>
+          <p class="price">MRP : ₹6,499</p>
+          <span class="badge">🔥 Hot Drop</span>
+        </div>
+        <div class="slide">
+          <img src="/img/NIKE+JUNIPER+TRAIL-Photoroom.png" alt="">
+          <p style="font-weight: bold;">Nike Juniper Trail</p>
+          <p class="price">MRP : ₹10,000</p>
+          <span class="badge">🔥 Hot Drop</span>
+        </div>
+        <div class="slide">
+          <img src="/img/W+NIKE+CORTEZ+VNTG-Photoroom.png" alt="">
+          <p style="font-weight: bold;">Nike Cortez</p>
+          <p class="price">MRP : ₹9,100</p>
+          <span class="badge">🔥 Hot Drop</span>
+        </div>
+        <div class="slide">
+          <img src="/img/JORDAN+LUKA-Photoroom.png" alt="">
+          <p style="font-weight: bold;">Nike Jordan Luka</p>
+          <p class="price">MRP : ₹8,000</p>
+          <span class="badge">🔥 Hot Drop</span>
+        </div>
+        <div class="slide">
+          <img src="/img/dunk-low-retro-Photoroom.png" alt="">
+          <p style="font-weight: bold;">Dunk Low Retro</p>
+          <p class="price">MRP : ₹10,495</p>
+          <span class="badge">🔥 Hot Drop</span>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <div class="cart-page" id="cartPage">
+    <div class="cart-content">
+      <span class="close-cart">&times;</span>
+      <h2>Your Cart</h2>
+      <div class="cart-items">
+        <div class="cartfooter">
+          <p>Total: <span id="cartTotal">₹0</span></p>
+          <button class="bttn small checkout">Checkout</button>
+           <button class="bttn small danger" onclick="resetCart()">Reset Cart</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</body>
+
+
+
+<footer class="site-footer">
+  <p>© 2025 NIKE — Rebrand Demo . Built with AI</p>
+</footer>
+
+<script src="script.js"></script>
+<script src="https://kit.fontawesome.com/37e4fc56b7.js" crossorigin="anonymous"></script>
+
+
+</html>
